@@ -71,7 +71,7 @@ if (!raw.includes('href="https://iforgotid.github.io/ai-risk/"')) fail("home can
 if (raw.includes("https://iforgotid.github.io/circular")) fail("canonical URL dropped the project path");
 
 const index = decode(fs.readFileSync(path.join(root, "index.html"), "utf8"));
-for (const bit of ["2026-11-23", "系统性", "局部", "CoreWeave 及高杠杆新云", "关键警报信号", "最新简报"]) {
+for (const bit of ["2026-12-07", "系统性", "局部", "CoreWeave 及高杠杆新云", "关键警报信号", "最新简报"]) {
   if (!index.includes(bit)) fail(`homepage missing ${bit}`);
 }
 if (!index.includes('<p class="rating-label">中到高</p>')) fail("homepage missing systemic rating 中到高");

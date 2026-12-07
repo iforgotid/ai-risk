@@ -95,6 +95,18 @@ weeks:
         parties: "AMD；合作方与 AI 客户"
         fact: "The Bear Cave 汇总：租约担保最高 85 亿美元、代客户签订 133 亿美元未来数据中心租约、62 亿美元云算力兜底采购、有条件股权投资上限 51 亿美元，合计约 330 亿美元"
         source: "https://thebearcave.substack.com/p/problems-at-amd-amd"
+  - date: "2026-12-07"
+    brief: /briefs/2026-12-07/
+    note: "本期新增：CoreWeave 为 Meta 合同定价 43.47 亿美元破产隔离 GPU 贷款（设施评级投资级，用于采购英伟达芯片）。因英伟达 10-Q 推迟，担保与承诺余额无附注更新。Nscale IPO 推迟属融资压力，不是新的英伟达担保。未查到英伟达对 OpenAI、CoreWeave、xAI 的新投资或新担保。"
+    entries:
+      - kind: 资产支持融资
+        parties: "CoreWeave Financing DDTL IV-V, LLC；Meta；英伟达（设备供应商）"
+        fact: "43.47 亿美元六年期延期提取定期贷款 B，由摩根士丹利与 MUFG 安排，定价 SOFR+300bp、发行价 98.75，订单超过 100 亿美元；设施评级 Moody's/Fitch/DBRS 为 Baa1/A–/A(low)，用于在佐治亚州 Dalton 安装近 6 万张 GPU，服务于 Meta 合同。非英伟达自身出资或新担保，但是以客户合同和芯片抵押融资购买英伟达 GPU；IFR 称公司此类设施合计已略超 340 亿美元"
+        source: "https://www.ifre.com/loans/2521897/coreweave-pays-a-premium-to-land-us4.35bn-meta-backed-chip-loan"
+      - kind: 资产支持融资
+        parties: "CoreWeave Financing DDTL IV-V, LLC；Meta；英伟达 GB300"
+        fact: "Fitch 在定价前的预期评级为 A−（高于 CoreWeave 主体 BB- 六档）；将采购 59,688 张英伟达 GB300，分三批安装，Meta 按可用度支付、属类 take-or-pay，合同期约 5.4 年；Fitch 压力情形下债务偿付覆盖率 1.17 倍"
+        source: "https://aistockwire.com/blog/coreweave-crwv-4-3-billion-meta-chip-loan-8-billion-orders-fitch-december-2026"
 
 
 sample: |
