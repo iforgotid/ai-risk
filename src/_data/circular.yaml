@@ -107,6 +107,26 @@ weeks:
         parties: "CoreWeave Financing DDTL IV-V, LLC；Meta；英伟达 GB300"
         fact: "Fitch 在定价前的预期评级为 A−（高于 CoreWeave 主体 BB- 六档）；将采购 59,688 张英伟达 GB300，分三批安装，Meta 按可用度支付、属类 take-or-pay，合同期约 5.4 年；Fitch 压力情形下债务偿付覆盖率 1.17 倍"
         source: "https://aistockwire.com/blog/coreweave-crwv-4-3-billion-meta-chip-loan-8-billion-orders-fitch-december-2026"
+  - date: "2026-12-14"
+    brief: /briefs/2026-12-14/
+    note: "本期新增：英伟达 12 月 9 日提交的 10-Q 确认截至 10 月 25 日担保最大敞口 1180 亿美元、新云承诺 320 亿美元，并披露截至 10 月 25 日股权投资 1140 亿美元、10 月 25 日之后至 12 月 7 日又购入或承诺 110 亿美元投资（对象未披露）；Nscale 与英伟达为过渡贷款提供的担保谈判据报拖延、仍未签约；CoreWeave 30 亿美元股票与认股权证发行由 Jane Street 购买，并预计新客户预付款超过 15 亿美元，属客户与投资人资金，不是英伟达出资或担保。未查到英伟达对 OpenAI、CoreWeave、xAI 的新投资或新担保。"
+    entries:
+      - kind: 担保
+        parties: "英伟达；新云、SB Energy / OpenAI 园区及电力与系统融资"
+        fact: "截至 10 月 25 日，担保最大总敞口 1180 亿美元：新云土地、电力与厂房担保 35 亿，SB Energy 信用支持担保 1050 亿，电力与系统信用支持担保 95 亿；新云相关担保的合作方已存入 7.12 亿美元托管资金，未从敞口中扣除；公司称迄今未就担保付款。SB Energy 担保为 OpenAI 关联方在俄亥俄 PORTS 园区约 4.25GW 的租约提供信用支持，随九个建设阶段完成而增加，对价是园区在有限例外下只部署英伟达 AI 基础设施；英伟达另有选择权，可为约 3.8GW 的额外负荷分阶段提供信用支持。"
+        source: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      - kind: 算力采购承诺
+        parties: "英伟达；新云"
+        fact: "新云云服务承诺 320 亿美元，10-Q 称只有在新云取得融资、算力部署并经英伟达验收后才生效，“绝大多数”尚未生效；若新云未能把承诺算力卖给第三方客户，英伟达已同意购买该部分算力。"
+        source: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      - kind: 股权投资
+        parties: "英伟达；前沿实验室、基础设施融资方和其他私营公司（未具名）"
+        fact: "10-Q 披露，截至 10 月 25 日股权投资 1140 亿美元，股权投资承诺 200 亿美元，对象包括一家前沿实验室、基础设施融资方和其他私营公司；三季度结束后至 12 月 7 日，又购入或承诺了 110 亿美元新的可交易和不可交易投资，文件未披露对象。"
+        source: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      - kind: 担保
+        parties: "英伟达；Nscale 西弗吉尼亚 Monarch 园区（租户 Anthropic）"
+        fact: "Bloomberg 12 月 9 日称，Nscale 为支持 Monarch 园区建设一直在与英伟达商谈信用担保，以便取得过渡贷款，但谈判拖延、仍未达成；英伟达是 Nscale 的投资人。"
+        source: "https://finance.yahoo.com/technology/articles/nscale-axes-1-65-billion-092442824.html"
 
 
 sample: |
